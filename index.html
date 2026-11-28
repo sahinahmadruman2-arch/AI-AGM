@@ -1,92 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10152b">
-  <meta name="description" content="A little corner of the internet made to say hello.">
-  <title>HELLO — A little hello goes a long way</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=5">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d18"><meta name="description" content="AGM AI — a private, browser-powered AI assistant.">
+<title>AGM AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <div class="grain"></div>
-
-  <header class="topbar">
-    <a class="wordmark" href="#" aria-label="Hello home"><span class="wordmark-dot"></span> HELLO<span class="period">.</span></a>
-    <span class="top-note"><span class="live-dot"></span> A SMALL MOMENT OF GOOD VIBES</span>
-  </header>
-
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="orbit orbit-one"></div>
-      <div class="orbit orbit-two"></div>
-      <div class="hello-art" aria-hidden="true">
-        <span class="hello-star star-a">✳</span>
-        <span class="hello-star star-b">✦</span>
-        <span class="hello-star star-c">✧</span>
-        <div class="hello-face"><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="smile"></span></div>
-      </div>
-
-      <p class="eyebrow">HEY THERE, INTERNET FRIEND</p>
-      <h1 id="hero-title">A simple <span>hello.</span><br>That’s where it starts.</h1>
-      <p class="intro">In a busy world, a little hello can make a moment brighter.<br class="desktop-break"> So here's one, just for you.</p>
-
-      <div class="greeting-card">
-        <label for="nameInput">MAKE IT PERSONAL</label>
-        <div class="greeting-form">
-          <input id="nameInput" type="text" maxlength="28" placeholder="What's your name?" autocomplete="given-name">
-          <button id="helloButton" type="button">Say hello <span aria-hidden="true">↗</span></button>
-        </div>
-        <p id="greetingMessage" class="greeting-message" aria-live="polite">A little kindness looks good on everyone.</p>
-      </div>
-
-      <div class="micro-row">
-        <span><span class="tiny-spark">✦</span> Be kind</span>
-        <span><span class="tiny-spark">✦</span> Stay curious</span>
-        <span><span class="tiny-spark">✦</span> Spread good energy</span>
-      </div>
-    </section>
-
-    <section class="note-section">
-      <div class="note-card">
-        <span class="note-icon">“</span>
-        <p>Every great conversation, friendship, and adventure can begin with one tiny word.</p>
-        <span class="note-caption">NEVER UNDERESTIMATE A HELLO.</span>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>© 2026 HELLO PROJECT</span>
-    <span>MADE TO BRIGHTEN YOUR DAY <b>✦</b></span>
-  </footer>
-
-  <script>
-    const nameInput = document.getElementById("nameInput");
-    const helloButton = document.getElementById("helloButton");
-    const greetingMessage = document.getElementById("greetingMessage");
-
-    function sayHello() {
-      const name = nameInput.value.trim();
-      greetingMessage.textContent = name
-        ? `Hello, ${name.replace(/[<>]/g, "")}! 👋 Hope your day is amazing.`
-        : "Hello, you! 👋 Hope your day is amazing.";
-      greetingMessage.classList.remove("pop");
-      void greetingMessage.offsetWidth;
-      greetingMessage.classList.add("pop");
-      helloButton.classList.add("clicked");
-      window.setTimeout(() => helloButton.classList.remove("clicked"), 220);
-    }
-
-    helloButton.addEventListener("click", sayHello);
-    nameInput.addEventListener("keydown", event => {
-      if (event.key === "Enter") sayHello();
-    });
-  </script>
-</body>
-</html>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="brand-mark">A</div><div><b>AGM AI</b><small>YOUR BROWSER ASSISTANT</small></div><button class="icon-btn close-sidebar" id="closeSidebar" aria-label="Close menu">×</button></div>
+ <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+ <div class="side-label">RECENT CHATS</div><div class="history" id="history"></div>
+ <div class="sidebar-bottom"><div class="privacy"><span class="green-dot"></span><div><b>Browser-powered</b><small>No personal server required</small></div></div><button class="side-action" id="clearHistory">Clear chat history</button><div class="version">AGM AI · BROWSER EDITION</div></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main class="main">
+ <header class="topbar"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="top-title"><span class="mobile-brand">AGM AI</span><span class="model-pill"><i></i> Qwen 0.5B · Local</span></div><div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button><a class="icon-btn github-link" href="https://github.com/sahinahmadruman2-arch/AI-AGM" target="_blank" rel="noopener" aria-label="GitHub">⌘</a></div></header>
+ <section class="chat-area" id="chatArea">
+  <div class="welcome" id="welcome"><div class="welcome-symbol"><span>A</span><i></i></div><p class="eyebrow">AGM STUDIO PRESENTS</p><h1>What can I help<br><em>you with?</em></h1><p class="welcome-copy">A lightweight AI that runs right in your browser.<br>Ask, explore, create, and learn.</p>
+  <div class="suggestions"><button class="suggestion" data-prompt="Explain how artificial intelligence works in simple words."><span>✦</span><b>Explain something</b><small>Make a complex topic simple</small></button><button class="suggestion" data-prompt="Give me 5 creative Roblox game ideas with unique gameplay loops."><span>◇</span><b>Get creative</b><small>Ideas, stories and projects</small></button><button class="suggestion" data-prompt="What is the weather in Sylhet, Bangladesh right now?"><span>☼</span><b>Check the weather</b><small>Get current conditions</small></button><button class="suggestion" data-prompt="Write a beginner-friendly JavaScript learning roadmap."><span>⌘</span><b>Learn to code</b><small>Step-by-step explanations</small></button></div></div>
+  <div class="messages" id="messages"></div>
+ </section>
+ <footer class="composer-wrap"><div class="status-line" id="statusLine"><span class="green-dot"></span> Ready when you are</div><form class="composer" id="chatForm"><textarea id="messageInput" rows="1" maxlength="6000" placeholder="Message AGM AI..." autocomplete="off"></textarea><button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button></form><div class="composer-note">AGM can make mistakes. Verify important information. <span>Chats stay in this browser.</span></div></footer>
+</main></div>
+<script type="module" src="./app.js"></script>
+</body></html>
