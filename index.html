@@ -1,182 +1,92 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="theme-color" content="#b8e2ff">
-  <meta name="description" content="AGM AI is developing right now. We're building a better AI experience for you.">
-
-  <title>AGM AI — Coming Soon</title>
-
+  <meta name="theme-color" content="#10152b">
+  <meta name="description" content="A little corner of the internet made to say hello.">
+  <title>HELLO — A little hello goes a long way</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Main stylesheet -->
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
-
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grain"></div>
 
-  <!-- Sky background -->
-  <div class="sky-background"></div>
-  <div class="sky-overlay"></div>
-  <div class="sun"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Hello home"><span class="wordmark-dot"></span> HELLO<span class="period">.</span></a>
+    <span class="top-note"><span class="live-dot"></span> A SMALL MOMENT OF GOOD VIBES</span>
+  </header>
 
-  <!-- Animated background clouds -->
-  <div class="floating-cloud cloud-one"></div>
-  <div class="floating-cloud cloud-two"></div>
-  <div class="floating-cloud cloud-three"></div>
-
-  <main class="page">
-
-    <!-- Navigation -->
-    <nav class="navbar">
-
-      <a class="brand" href="#" aria-label="AGM AI Home">
-        <div class="brand-logo">A</div>
-
-        <div>
-          <strong>AGM AI</strong>
-          <span>Intelligence, simplified.</span>
-        </div>
-      </a>
-
-      <div class="nav-status">
-        <span class="status-dot"></span>
-        DEVELOPMENT MODE
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="hello-art" aria-hidden="true">
+        <span class="hello-star star-a">✳</span>
+        <span class="hello-star star-b">✦</span>
+        <span class="hello-star star-c">✧</span>
+        <div class="hello-face"><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="smile"></span></div>
       </div>
 
-    </nav>
+      <p class="eyebrow">HEY THERE, INTERNET FRIEND</p>
+      <h1 id="hero-title">A simple <span>hello.</span><br>That’s where it starts.</h1>
+      <p class="intro">In a busy world, a little hello can make a moment brighter.<br class="desktop-break"> So here's one, just for you.</p>
 
-    <!-- Main hero -->
-    <section class="hero">
-
-      <div class="announcement">
-        <span class="announcement-dot"></span>
-        SOMETHING NEW IS IN THE CLOUDS
+      <div class="greeting-card">
+        <label for="nameInput">MAKE IT PERSONAL</label>
+        <div class="greeting-form">
+          <input id="nameInput" type="text" maxlength="28" placeholder="What's your name?" autocomplete="given-name">
+          <button id="helloButton" type="button">Say hello <span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="greetingMessage" class="greeting-message" aria-live="polite">A little kindness looks good on everyone.</p>
       </div>
 
-      <!-- Cute cloud mascot -->
-      <div class="mascot-area">
-
-        <div class="mascot-glow"></div>
-
-        <div class="mascot">
-
-          <div class="cloud-shape">
-
-            <div class="cloud-face">
-              <span class="eye left-eye"></span>
-              <span class="eye right-eye"></span>
-              <span class="mouth"></span>
-            </div>
-
-            <div class="cheek left-cheek"></div>
-            <div class="cheek right-cheek"></div>
-
-          </div>
-
-          <div class="sparkle sparkle-one">✦</div>
-          <div class="sparkle sparkle-two">✧</div>
-          <div class="sparkle sparkle-three">✦</div>
-
-        </div>
-
-        <div class="mascot-shadow"></div>
-
+      <div class="micro-row">
+        <span><span class="tiny-spark">✦</span> Be kind</span>
+        <span><span class="tiny-spark">✦</span> Stay curious</span>
+        <span><span class="tiny-spark">✦</span> Spread good energy</span>
       </div>
-
-      <div class="hero-content">
-
-        <div class="eyebrow">
-          A NEW CHAPTER BEGINS
-        </div>
-
-        <h1>
-          Something
-          <span>amazing</span>
-          is coming.
-        </h1>
-
-        <p class="main-description">
-          The AGM AI is developing right now.
-          We want to give the best experience to you.
-          So we're taking our time to build something truly special.
-        </p>
-
-        <!-- Development status -->
-        <div class="development-card">
-
-          <div class="development-top">
-
-            <div class="development-icon">✦</div>
-
-            <div class="development-info">
-              <strong>AGM AI is under development</strong>
-              <span>Our next chapter is being built.</span>
-            </div>
-
-            <span class="working-pill">BUILDING</span>
-
-          </div>
-
-          <div class="progress-track">
-            <div class="progress-shimmer"></div>
-          </div>
-
-          <div class="progress-caption">
-            <span>Working behind the clouds</span>
-            <span>Stay tuned ☁️</span>
-          </div>
-
-        </div>
-
-        <!-- Features -->
-        <div class="features">
-
-          <div class="feature">
-            <div class="feature-icon">✧</div>
-            <strong>Smarter AI</strong>
-            <span>Better conversations</span>
-          </div>
-
-          <div class="feature">
-            <div class="feature-icon">⌕</div>
-            <strong>Better Research</strong>
-            <span>Useful information</span>
-          </div>
-
-          <div class="feature">
-            <div class="feature-icon">♡</div>
-            <strong>Better Experience</strong>
-            <span>Designed for everyone</span>
-          </div>
-
-        </div>
-
-        <div class="bottom-note">
-          <span class="heart">♥</span>
-          Made with care by AGM Studio
-        </div>
-
-      </div>
-
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <span>© 2026 AGM AI</span>
-      <span>GOOD THINGS TAKE TIME.</span>
-    </footer>
-
+    <section class="note-section">
+      <div class="note-card">
+        <span class="note-icon">“</span>
+        <p>Every great conversation, friendship, and adventure can begin with one tiny word.</p>
+        <span class="note-caption">NEVER UNDERESTIMATE A HELLO.</span>
+      </div>
+    </section>
   </main>
 
+  <footer class="footer">
+    <span>© 2026 HELLO PROJECT</span>
+    <span>MADE TO BRIGHTEN YOUR DAY <b>✦</b></span>
+  </footer>
+
+  <script>
+    const nameInput = document.getElementById("nameInput");
+    const helloButton = document.getElementById("helloButton");
+    const greetingMessage = document.getElementById("greetingMessage");
+
+    function sayHello() {
+      const name = nameInput.value.trim();
+      greetingMessage.textContent = name
+        ? `Hello, ${name.replace(/[<>]/g, "")}! 👋 Hope your day is amazing.`
+        : "Hello, you! 👋 Hope your day is amazing.";
+      greetingMessage.classList.remove("pop");
+      void greetingMessage.offsetWidth;
+      greetingMessage.classList.add("pop");
+      helloButton.classList.add("clicked");
+      window.setTimeout(() => helloButton.classList.remove("clicked"), 220);
+    }
+
+    helloButton.addEventListener("click", sayHello);
+    nameInput.addEventListener("keydown", event => {
+      if (event.key === "Enter") sayHello();
+    });
+  </script>
 </body>
 </html>
